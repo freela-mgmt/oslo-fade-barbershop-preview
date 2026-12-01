@@ -1,0 +1,115 @@
+{
+  "assets": [
+    {
+      "id": "hero",
+      "source_ids": [
+        "hero-photo"
+      ],
+      "source_url": "https://unsplash.com/photos/a-man-getting-his-hair-cut-in-a-barber-shop-y9xnUFMFGKw",
+      "local_path": "/home/bruno/Desktop/projects/site-studio/research/oslo-fade-barbershop/assets/hero-960.webp",
+      "status": "downloaded",
+      "media_type": "image/webp",
+      "description": "Licensed illustrative photograph, not actual Oslo Fade staff or premises.",
+      "suggested_use": "hero",
+      "rights_status": "known-permitted",
+      "rights_evidence": "Source states free Unsplash License. Terms reused from prior collected license.",
+      "variants": [
+        {
+          "file": "apps/web/public/images/hero-480.webp",
+          "source_url": "https://images.unsplash.com/photo-1593702233354-259d1f794ed1?fm=webp&w=480&q=72",
+          "width": 480,
+          "height": 320,
+          "bytes": 41032,
+          "sha256": "fbe990f7a99f94fced6a9d1f52d24cf1a80ded1080f818232b31a0c058da419d"
+        },
+        {
+          "file": "apps/web/public/images/hero-960.webp",
+          "source_url": "https://images.unsplash.com/photo-1593702233354-259d1f794ed1?fm=webp&w=960&q=72",
+          "width": 960,
+          "height": 640,
+          "bytes": 106200,
+          "sha256": "07b393156e8f89d55f3b60e5fb482e20a50aa3a354512356eeb7ec8982faee3b"
+        },
+        {
+          "file": "apps/web/public/images/hero-1440.webp",
+          "source_url": "https://images.unsplash.com/photo-1593702233354-259d1f794ed1?fm=webp&w=1440&q=72",
+          "width": 1440,
+          "height": 960,
+          "bytes": 192628,
+          "sha256": "4148641ba2672725469180fe9da52f5ac2c3acf0ee180206737f915c1cc8f0c6"
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "source_ids": [
+        "detail-photo"
+      ],
+      "source_url": "https://unsplash.com/photos/man-in-black-and-gray-jacket-sitting-on-barber-chair-L5fQhBfTQPs",
+      "local_path": "/home/bruno/Desktop/projects/site-studio/research/oslo-fade-barbershop/assets/detail-960.webp",
+      "status": "downloaded",
+      "media_type": "image/webp",
+      "description": "Licensed illustrative photograph, not actual Oslo Fade staff or premises.",
+      "suggested_use": "detail",
+      "rights_status": "known-permitted",
+      "rights_evidence": "Source states free Unsplash License. Terms reused from prior collected license.",
+      "variants": [
+        {
+          "file": "apps/web/public/images/detail-480.webp",
+          "source_url": "https://images.unsplash.com/photo-1605497788116-1f20ad55ea7f?fm=webp&w=480&q=72",
+          "width": 480,
+          "height": 720,
+          "bytes": 79466,
+          "sha256": "8a712e2c8139770e3bedb705fa5f7599d725334d30db3235107087d67884fbbc"
+        },
+        {
+          "file": "apps/web/public/images/detail-960.webp",
+          "source_url": "https://images.unsplash.com/photo-1605497788116-1f20ad55ea7f?fm=webp&w=960&q=72",
+          "width": 960,
+          "height": 1440,
+          "bytes": 199888,
+          "sha256": "fd07a5a6b4e356d4088d8625c20133aa8151b867fc9fd2a8aaec2b86da7aabd2"
+        },
+        {
+          "file": "apps/web/public/images/detail-1440.webp",
+          "source_url": "https://images.unsplash.com/photo-1605497788116-1f20ad55ea7f?fm=webp&w=1440&q=72",
+          "width": 1440,
+          "height": 2160,
+          "bytes": 320736,
+          "sha256": "131552124210484fb575b6ed59e9008d8ff20f8807c8fd491e7593e58f76c813"
+        }
+      ]
+    },
+    {
+      "id": "outfit",
+      "source_url": "https://fonts.googleapis.com/css2?family=Outfit:wght@700&display=swap",
+      "source_ids": [
+        "outfit"
+      ],
+      "local_path": "/home/bruno/Desktop/projects/site-studio/research/oslo-fade-barbershop/assets/outfit.woff2",
+      "status": "downloaded",
+      "media_type": "font/woff2",
+      "description": "Outfit Latin 700",
+      "suggested_use": "heading",
+      "rights_status": "known-permitted",
+      "rights_evidence": "SIL OFL saved with the font.",
+      "bytes": 14060
+    },
+    {
+      "id": "worksans",
+      "source_url": "https://fonts.googleapis.com/css2?family=Work+Sans:wght@400&display=swap",
+      "source_ids": [
+        "worksans"
+      ],
+      "local_path": "/home/bruno/Desktop/projects/site-studio/research/oslo-fade-barbershop/assets/worksans.woff2",
+      "status": "downloaded",
+      "media_type": "font/woff2",
+      "description": "Work Sans Latin 400",
+      "suggested_use": "body",
+      "rights_status": "known-permitted",
+      "rights_evidence": "SIL OFL saved with the font.",
+      "bytes": 19900
+    }
+  ],
+  "note": "Only licensed illustrations/fonts published. No unlicensed client photo or logo copied."
+}

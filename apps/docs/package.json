@@ -1,0 +1,19 @@
+{
+  "name": "@fade/docs",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack -p3016",
+    "build": "next build --webpack",
+    "start": "next dev --webpack -p3016"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "@fade/core": "workspace:*",
+    "@fade/design-system": "workspace:*",
+    "@fade/config-tailwind": "workspace:*",
+    "zod": "^4.0.0"
+  }
+}

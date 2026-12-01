@@ -1,0 +1,110 @@
+{
+  "name": "Oslo Fade Barbershop",
+  "brand1": "OSLO",
+  "brand2": "FADE",
+  "descriptor": "BARBERSHOP",
+  "preview": "Uavhengig designforslag · Ikke en offisiell nettside",
+  "skip": "Hopp til innhold",
+  "navLabel": "Hovedmeny",
+  "nav": [
+    {
+      "text": "Klippen",
+      "href": "#klippen"
+    },
+    {
+      "text": "Finn oss",
+      "href": "#finn-oss"
+    },
+    {
+      "text": "Kontakt",
+      "href": "#kontakt"
+    }
+  ],
+  "heroKicker": "TØYENGATA 27A · OSLO",
+  "heroText": "En klipp som passer deg. Fortell oss hvilken stil du ønsker, så tar vi praten om håret, detaljene og en tid som passer.",
+  "primary": "Snakk med oss",
+  "call": "Ring om en time",
+  "phone": "939 26 527",
+  "phoneE164": "+4793926527",
+  "phoneUrl": "tel:+4793926527",
+  "whatsapp": "https://wa.me/4793926527",
+  "whatsappLabel": "Skriv på WhatsApp",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Oslo%20Fade%20Barbershop&query_place_id=ChIJ53RHGKpvQUYRdHMh-GAJIQI",
+  "directions": "Finn veien hit",
+  "social": "https://www.tiktok.com/@oslo.fade.barbersh",
+  "socialLabel": "Oslo Fade på TikTok",
+  "rating": "4,9",
+  "ratingScale": "/ 5",
+  "reviewCount": "27 Google-anmeldelser",
+  "ratingDate": "Registrert 1. desember 2026",
+  "photoLabel": "ILLUSTRASJONSFOTO",
+  "heroAlt": "Illustrasjonsfoto av en barber som arbeider med detaljene i en hårklipp. Ikke fra Oslo Fade.",
+  "detailAlt": "Illustrasjonsfoto av en hårklipp foran et speil. Bildet viser ikke Oslo Fade.",
+  "cutKicker": "01 / KLIPPEN DIN",
+  "cutTitle": "DIN STIL.",
+  "cutTitle2": "VÅRT UTGANGSPUNKT.",
+  "cutText": "Et bilde du liker, litt kortere på sidene eller bare en oppfriskning? Fortell oss hva du ser for deg.",
+  "steps": [
+    {
+      "title": "Vis oss retningen",
+      "text": "Ta gjerne med et referansebilde, eller forklar hva du ønsker å endre."
+    },
+    {
+      "title": "Avklar detaljene",
+      "text": "Spør om klippen, prisen og hva som passer for håret ditt."
+    },
+    {
+      "title": "Finn en tid",
+      "text": "Ring eller send en melding for å høre når det passer å komme."
+    }
+  ],
+  "cutNote": "Priser og ledig tid avklares direkte med salongen.",
+  "visitKicker": "02 / FINN OSS",
+  "visitTitle": "TØYENGATA.",
+  "visitNumber": "27A.",
+  "address": "Tøyengata 27A",
+  "city": "0578 Oslo",
+  "postalCode": "0578",
+  "locality": "Oslo",
+  "country": "NO",
+  "hoursTitle": "Åpningstider",
+  "hours": [
+    {
+      "day": "Mandag–lørdag",
+      "time": "10.00–19.00"
+    },
+    {
+      "day": "Søndag",
+      "time": "12.00–19.00"
+    }
+  ],
+  "schemaHours": [
+    "Mo-Sa 10:00-19:00",
+    "Su 12:00-19:00"
+  ],
+  "hoursNote": "Oppgitt på Google Maps. Ring gjerne for å bekrefte ved helligdager eller endringer.",
+  "contactKicker": "03 / EN PRAT FØR KLIPPEN",
+  "contactTitle": "KLAR NÅR",
+  "contactTitle2": "DU ER.",
+  "contactText": "Spør oss om klipp, pris eller en tid som passer.",
+  "faqTitle": "Før du kommer",
+  "faqs": [
+    {
+      "q": "Hvordan avtaler jeg en klipp?",
+      "a": "Ring 939 26 527 eller send en melding på WhatsApp for å spørre om ledig tid."
+    },
+    {
+      "q": "Hva koster det?",
+      "a": "Prisen avklares direkte med salongen ut fra hva du ønsker. Ingen prisliste er bekreftet for dette designforslaget."
+    },
+    {
+      "q": "Hvor ligger dere?",
+      "a": "Oslo Fade Barbershop ligger i Tøyengata 27A, 0578 Oslo. Bruk lenken til Google Maps for veibeskrivelse."
+    }
+  ],
+  "credit": "Illustrasjonsfoto: Michael DeMoya og delfina pan / Unsplash. Bildene viser ikke Oslo Fade, deres ansatte eller arbeid.",
+  "license": "https://unsplash.com/license",
+  "previewNote": "Et uavhengig designforslag. Identitet, innhold og åpningstider må godkjennes av virksomheten før offisiell lansering.",
+  "metaTitle": "Oslo Fade Barbershop | Hårklipp i Tøyengata 27A",
+  "metaDescription": "Designforslag for Oslo Fade Barbershop i Tøyengata 27A, Oslo. Finn åpningstider og kontakt salongen på 939 26 527."
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Oslo Fade Barbershop — preview notes",
+  "description": "Norwegian T0 site concept, provenance and design decisions.",
+  "sections": [
+    {
+      "title": "Scope and facts",
+      "text": "One static page, actual phone/validated WhatsApp,Maps directions and identity-matched TikTok link. Maps snapshot Dec1,2026: Tøyengata27A,4.9/27,Monday–Saturday10–19,Sunday12–19. No own website found. No invented price list,team,booking engine,forms or backend. Not the homonymous businesses at other addresses."
+    },
+    {
+      "title": "UI/UX Pro Max actually executed",
+      "text": "Two design-system queries returned General, explicitly recorded as fallback; a targeted product query matched the related Beauty/Spa/Wellness Service category. Outfit/Work Sans,clear hierarchy/contact and related cream/gold cues were adapted into a charcoal/cream/gold proposal. SaaS palettes and automatic motion presets rejected. See design-assets/ui-ux-pro-max.md."
+    },
+    {
+      "title": "Media and identity",
+      "text": "Proposed wordmark/palette, not a recovered brand. Licensed illustrative Unsplash photos by Michael DeMoya and delfina pan; not actual staff/premises, labeled on-page. Outfit700 and Work Sans400 Latin fonts locally served under SIL OFL. Client social media photos with unknown rights not republished."
+    },
+    {
+      "title": "Motion",
+      "text": "Emil/ask-emil → opportunity sweep → animate/choreograph → review-animations. One first-view sequence,once-only section reveals and pointer feedback. Static contact,address,rating/hours. Keyboard/native FAQ immediate; reduced motion collapses transforms and delays."
+    },
+    {
+      "title": "Architecture",
+      "text": "CMS JSON validated by Zod,read through CMS port/JSON adapter/ContentFactory(ConfigManager). infra.cms.provider=json,infra.config.provider=json,CONFIG_PROVIDER=json|env;unknown selections fail. Theme and design-system packages separate. Web nb-NO,docs en-US,static export. No Firebase."
+    },
+    {
+      "title": "Verification and release",
+      "text": "Sequential web/docs build,Next1worker,1536MB local Node heap. Direct responsive/functional/motion browser review and published mobile Lighthouse. Tests,lint,coverage,Storybook off. Dedicated freela-mgmt GitHub Pages public preview,noindex. Original baseline unavailable."
+    }
+  ]
+}
